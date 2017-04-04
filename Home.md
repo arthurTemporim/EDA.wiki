@@ -1,3 +1,3 @@
-# Welcome to the EDA wiki!
+## Data structure and algorithms
 
-# The exercises are in the sidebar
+> In the sidebar are the answers of the exircises.
