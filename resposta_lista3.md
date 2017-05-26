@@ -67,3 +67,20 @@ ExecutaProcesso(Processos, processoASerExecutado)
       processo = processoMaisDemorado
       ExecutaProcesso(Processos, processo)
 ```
+
+### 13.
+
+A melhor solução para este problema é ordenar os pedidos de forma decrescente de acordo com o PESOcliente/TEMPOcliente.
+
+### 15.
+
+Para solucionr o problema é necessário marcar alguns intervalos em que os marcados representam os alunos que tem que estar presentes na reunião.
+
+Primeiro é escolhido o intervalo *L* que termine mais tarde e que seja intersecção de 2 intervalos. Os intervalos são marcados como **ok**. E assim por diante.
+
+```
+Enquanto temIntervalosDesmarcados
+  Se intervalo == maisTarde & intervalo == intersecção
+    PegaEstudante(intervalo)
+    Marca(intervalo, intersecçãoSuperior, intersecçãoInferior)
+```
