@@ -70,7 +70,15 @@ ExecutaProcesso(Processos, processoASerExecutado)
 
 ### 13.
 
-A melhor solução para este problema é ordenar os pedidos de forma decrescente de acordo com o PESOcliente/TEMPOcliente.
+A melhor solução para este problema é ordenar os pedidos de forma decrescente.
+
+```
+Enquanto tem atividade
+  Se clienteImportante == esperando & copiadora == livre
+    Executa atividadeImportante
+  Senão Se copiadora == livre
+    Executa atividade
+```
 
 ### 15.
 
