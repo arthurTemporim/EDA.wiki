@@ -11,7 +11,7 @@ As questões que exigirem implementação podem ser encontradas o seguinte repos
 
 * [EDA](https://github.com/arthurTemporim/EDA)
 
-### 1.
+### 4.
 
 O exercío quer saber se em uma lista de eventos **S** os eventos a seguir ocorrem nesta ordem:
 
@@ -39,4 +39,31 @@ Se quantidadeEncontrados == tamanho S'
   S' está contido
 Senão
   S' não está contido
+```
+
+### 5.
+
+A solução deste problema é semelhante ao exemplo da "viagem de caminhão" apresentada em sala.
+
+Primeiro se coloca uma base na casa *h* mais distante do Oeste de forma que não passe das *4 milhas*, e então repita este passo para a casa mais distante possível sem deixar nenhuma descoberta.
+
+```
+Enquanto não chegou no Leste
+  Se casa mais distante possível antes de 4 milhas & casa descoberta
+    Coloca Base
+```
+
+### 7.
+
+A solução para este algoritmo é executar os processos pela ordem decrescente de tempo de execução do processo. De forma que o processo mais curto deverá ser o último.
+
+```
+ExecutaProcesso(Processos, processoASerExecutado)
+  Enquanto tem processos
+    Se processo == processoMaisDemorado
+      TiraProcessDaLista
+      Executa
+    Se processo != processoMaisDemorado && processoMaisDemorado não foi executado
+      processo = processoMaisDemorado
+      ExecutaProcesso(Processos, processo)
 ```
