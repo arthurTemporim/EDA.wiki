@@ -99,11 +99,33 @@ caminho_longo(n):
   retorne Passos[n]
 fim caminho_longo
 ```
-    
+
 ### 7.
 
 Para o preço das ações analisadas, de um dia i até n, lucro[j] determina o maior lucro que os investidores podem ter em uma ação para o dia j. O melhor investimento pode ser obtido pela função lucro[j] = max( 0, lucro[j-1] + preço(j) - preço(j-1)), para lucro[0] = 0 (comprar e vender no mesmo dia não da lucro). Assim, o melhor dia para vender as ações será o que possuir o maior lucro optido pela função, e o melhor dia para comprar será apartir do backtracking, a partir das escolhidas tomadas, aquela em que foi optado 0.
 
+### 28.
 
+#### (a).
 
+Se J for a organização ótima, por definição todos os trabalhos em J podem ser organizados para encontrar seus deadlines. A soluçõa para o problema é ordenar os trabalhos em J de acordo com seus deadlines a organização praticável para os trabalhos.
 
+#### (b).
+
+O seguinte algoritmo resolve o problema:
+
+Seleciona-Jobs(n,D)
+  array[n][D]
+  array[n][D]
+  Para d = D
+    M[d] = 0
+    S[d] = x
+  Para m = 1 ate n
+    Para d = 0 ate D
+      Se M[m-1][d] > M[m-1, d-t]+1 então
+        M[m,d] = M[m-1,d]
+        S[m,d] = S[m-1,d]
+      Senão
+        M[m,d] = M[m-1,d-t]+1
+        S[m,d] = S[m-1,d-t]
+  Retorne M[n,D] e S[n,D]
