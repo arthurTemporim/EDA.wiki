@@ -100,11 +100,9 @@ caminho_longo(n):
 fim caminho_longo
 ```
     
+### 7.
 
-  
-
-
-
+Para o preço das ações analisadas, de um dia i até n, lucro[j] determina o maior lucro que os investidores podem ter em uma ação para o dia j. O melhor investimento pode ser obtido pela função lucro[j] = max( 0, lucro[j-1] + preço(j) - preço(j-1)), para lucro[0] = 0 (comprar e vender no mesmo dia não da lucro). Assim, o melhor dia para vender as ações será o que possuir o maior lucro optido pela função, e o melhor dia para comprar será apartir do backtracking, a partir das escolhidas tomadas, aquela em que foi optado 0.
 
 
 
